@@ -1,6 +1,6 @@
 [![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
-[![rank](https://make.fun/badge/kizu-gatekeeper/card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
-[![reward](https://make.fun/badge/kizu-gatekeeper/card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/kizu-gatekeeper/card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/kizu-gatekeeper/card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 
 Bounty: https://make.fun/bounty/best-card-game-20261218-0000
 
